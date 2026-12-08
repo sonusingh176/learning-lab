@@ -1,0 +1,27 @@
+
+{
+    "apps":[
+        {
+            "name":"codeiprove",
+            "script":"./app.js",
+            "watch":true,
+            "ignore_watch":["node_modules","public"],
+            "instances":1,
+            "exec_mode":"cluster",
+            "env":{
+                "DB_NAME":"P2_IMPROVE_DB"
+            }
+        },
+    
+        {
+            "name": "daily-reminder",
+            "script": "./reminder.js",
+            "cron_restart": "0 16 * * *",
+            "autorestart": false,
+            "watch": false,
+            "env": {
+                "TZ": "Asia/Kolkata"
+            }
+        }
+    ]
+} 
