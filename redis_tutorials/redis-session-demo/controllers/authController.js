@@ -25,3 +25,29 @@ export const login = (req, res) => {
     user: req.session.user,
   });
 };
+
+
+
+export const logout = (req, res) => {
+
+  // Current session destroy karna
+  req.session.destroy((error) => {
+
+    // Agar session destroy karte waqt error aaye
+    if (error) {
+      return res.status(500).json({
+        message: "Logout failed",
+      });
+    }
+
+    // Browser ki session cookie clear karna
+    res.clearCookie("connect.sid", {
+      path: "/",
+    });
+
+    // Logout response
+    res.json({
+      message: "Logout successful",
+    });
+  });
+};
