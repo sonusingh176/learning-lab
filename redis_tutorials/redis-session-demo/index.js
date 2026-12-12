@@ -8,6 +8,7 @@ import redisClient from "./config/redis.js";
 
 // Auth routes import karna
 import authRoutes from "./routes/authRoutes.js";
+import userRoutes from "./routes/userRoutes.js";
 
 const app = express();
 
@@ -35,7 +36,12 @@ app.use(
 // Auth routes register karna
 app.use("/api/auth", authRoutes);
 
+// User routes register karna
+app.use("/api/user", userRoutes);
+
 // Server start karna
 app.listen(3000, () => {
   console.log("Server running on port 3000");
 });
+
+
