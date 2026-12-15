@@ -8,7 +8,8 @@ const ai = new GoogleGenAI({
 });
 
 const response = await ai.models.generateContent({
-  model: "gemini-3.5-flash-lite",
+  //model: "gemini-2.5-flash",//not working
+ model: "gemini-3.5-flash-lite", //workng
   contents: "Say hello in one sentence."
 });
 
