@@ -75,6 +75,7 @@ app.post("/api/weather", async (req, res) => {
       ]
     });
 
+    console.log(result);
     // Get the last AI message
     const finalMessage = result.messages.at(-1);
 
