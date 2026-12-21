@@ -1,32 +1,30 @@
-.stream() – Receive generated output progressively
-Simple definition: .stream() allows you to receive the LLM's response in small chunks instead of waiting for the complete response.
+1. .withRetry()
+Imagine you have a LangChain application that sends a question to Gemini.
 
-Imagine you ask Gemini:
+Sometimes Gemini might fail because:
+- Temporary network issue.
+- API server is busy.
+- Rate limit is reached.
+- Temporary service error.
+Instead of immediately showing an error to the user, you can tell LangChain:
 
-"What is Node.js?"
+"If this task fails, try it again."
 
-With .invoke(), Gemini generates the complete answer first, then sends it to you.
-
-With .stream(), Gemini starts sending the answer piece by piece as it generates it.
-
+That's the purpose of .withRetry().
 
 ======================================
              Image(check for understanding)
 ======================================
 
-3. Where is .stream() useful?
-For example, imagine you are building an AI chatbot.
-- User sends a question.
-- Gemini starts generating the answer.
-- Your frontend displays the answer as it arrives.
-- The user doesn't have to wait for the complete response before seeing anything.
+For example, you can configure a maximum of three attempts.
 
-This is commonly called streaming response or token streaming.
+Important: .withRetry() doesn't fix the API error. It simply gives the operation another chance.
+Practical use
+Suppose your application uses Gemini to generate a summary of an uploaded PDF.
 
-4. .invoke() vs .batch() vs .stream()
-Method	Purpose
-.invoke()	Process one input and get the complete response.
-.batch()	Process multiple inputs and get multiple results.
-.stream()	Process one input and receive output progressively.
-
-One important point: .stream() does not mean Gemini thinks faster. It means the output is delivered progressively, improving the experience because the user can start reading earlier.
+If Gemini temporarily fails, .withRetry() can automatically try the request again instead of immediately returning an error.
+When should you use it?
+- Temporary network failures.
+- Temporary API server errors.
+- Occasional rate-limit errors, where retrying is appropriate.
+Don't blindly retry every error. For example, an invalid API key won't become valid by retrying.
