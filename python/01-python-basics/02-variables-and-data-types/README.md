@@ -28,5 +28,9 @@
 
 ### 6. How do you swap two variables in Python without a third variable?
 **Answer:** Python allows tuple unpacking in one line:
-```python
-a, b = b, a
+<!-- ```python
+a, b = b, a -->
+
+
+### 7. What are f-strings??
+**Answer:** An f-string is a clean way to put variables inside a string by adding f before the quotes and wrapping variables in {}. Example: f"Hello, {name}"
