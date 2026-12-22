@@ -60,4 +60,34 @@ print(clean_text.lower())   # convert in lower
 print(clean_text.upper())   # convert in upper
 print(clean_text.replace("AI","Backend"))
 print(clean_text[0:6])         # "Python" (index 0 to 5)
+print(clean_text[1:]) # remove 1st character from string
 print(clean_text[-2]) # "AI" (last 2 characters)
+
+# 6. Mutable vs Immutable Example
+
+# Immutable: string
+greeting = "hello"
+
+# greeting[0]="H" # Raises TypeError!
+new_greeting="H" + greeting[1:] 
+print(new_greeting)
+
+# Mutable: list
+skills = ["React", "Node.js"]
+skills.append("Python") # Modifies the same list in place
+print(skills)
+
+
+# 7. == vs is
+list1 = [1,2,3]
+list2 = [1,2,3]
+
+list3 = list1
+
+print(list1 == list2) # True  (same value)
+print(list1 is list2) # False (different memory locations) -check value as well as memory location
+print(list1 is list3)  # True  (same memory location)
+
+# 8. Simple User Input Practice (uncomment to run interactively)
+# user_name = input("Enter your name: ")
+# print(f"Welcome to Python, {user_name}!")
