@@ -7,6 +7,8 @@
 
 ## Interview Questions & Answers
 
+### range(start, stop, step) is built in method for generating  interger in given range.
+
 ### 1. What is the difference between `break`, `continue`, and `pass`?
 **Answer:** `break` exits the loop completely. `continue` skips the current iteration and jumps to the next one. `pass` does nothing and is used as an empty placeholder so Python does not throw a syntax error.
 
