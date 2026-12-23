@@ -33,3 +33,9 @@ Step-by-step:
 - Remove 2, 3 (from set2)
 - Remove 4, 5 (from set3)
 Output:{1}
+
+===========================================
+
+In Python, the built-in list() function is a constructor that creates a new list object. It either returns an empty list or converts an existing iterable (like a string, tuple, set, or dictionary) into a list
+Ex:
+list([iterable])
