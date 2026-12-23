@@ -51,6 +51,8 @@ for n in range(2,11,2):
     print(n, end=" ") #prints a space instead of a new line
 print()
 
+
+
 #  Looping with enumerate() (index + value)
 topics = ["FastAPI", "RAG", "LangChain"]
 for index, topic in enumerate(topics, start=1):
@@ -63,3 +65,20 @@ scores = [90, 85]
 for name,mark in zip(names,scores):
     print(name ,"scored",mark)
     # print(f"{name} scored {mark}")
+
+for i in range(10,0,-1):
+    print("i: ", i)
+
+#even number check
+for num in range(1,11):
+    if num % 2 ==0:
+        print(num)
+
+for num in range(1, 11):
+    print("2 x",num,"=",2*num)
+
+
+for num in range(1,6):
+    print(num)
+else:
+    print("Loop completed")
