@@ -1,6 +1,18 @@
 {
-  "name": "langchain-learning",
+  "name": "langchain",
   "version": "1.0.0",
+  "description": "",
+  "main": "setup.js",
   "type": "module",
-  "private": true
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^1.5.7",
+    "@langchain/google": "^0.2.23",
+    "dotenv": "^18.0.10"
+  }
 }
