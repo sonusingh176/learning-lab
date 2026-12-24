@@ -82,3 +82,11 @@ for num in range(1,6):
     print(num)
 else:
     print("Loop completed")
+
+    # 5. break, continue, and pass
+for num in range(1,7):
+    if num == 2:
+        continue
+    if num == 5:
+        break
+    print("Num: ",num)
