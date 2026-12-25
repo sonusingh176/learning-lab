@@ -62,3 +62,36 @@ and vector store integrations.
 - [ ] Connect Google Gemini.
 - [ ] Send a question to Gemini.
 - [ ] Print the response.
+
+
+## About Built-In methods:
+What is initChatModel in LangChain?
+
+
+initChatModel() is a helper function in LangChain that allows you to initialize a chat model without importing a separate model class for every AI provider.
+
+Normally, you initialize Gemini like this:
+==============================================
+import { ChatGoogle } from "@langchain/google";
+
+const model = new ChatGoogle({
+    model: "gemini-3.5-flash-lite"
+});
+=============================================
+
+With initChatModel, you can initialize the model using a common function.
+
+The main benefit is that switching between AI providers becomes easier.
+---------------------------------------------
+import "dotenv/config";
+import { initChatModel } from "langchain";
+
+const model = await initChatModel("gemini-3.5-flash-lite", {
+    modelProvider: "google",
+    temperature: 0
+});
+
+const response = await model.invoke("Explain Node.js in simple words.");
+
+console.log(response.content);
+---------------------------------------------
