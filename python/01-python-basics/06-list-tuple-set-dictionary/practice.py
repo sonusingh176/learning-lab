@@ -12,6 +12,32 @@ print("skills:",skills)
 
 print("List:", skills)
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # 2. TUPLE: Ordered, immutable, allows duplicates
 coordinates = (22.7196, 75.8577)  # Latitude, Longitude
 lat, lon = coordinates            # Tuple unpacking

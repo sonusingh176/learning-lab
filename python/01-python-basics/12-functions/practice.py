@@ -79,3 +79,12 @@ register_user(
 )
 
 
+# Nested function
+
+def process_order():
+    def calculate_tax(price):
+        return price * 0.5
+
+    return calculate_tax(1000)
+
+print(process_order())
