@@ -1,0 +1,3 @@
+Day 2: Learning File Handling in Python.
+Using 'with' automatically closes the file.
+Appended line: Practice daily!

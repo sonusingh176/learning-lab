@@ -52,6 +52,11 @@ from utils import add
 
 print(add(10, 20))
 
+
+
+OR
+
+jo dependencis hoti hai usko file me import krte hai
  -->
 
  ### Important: In Python, you don't need an export keyword to import a function from another module.

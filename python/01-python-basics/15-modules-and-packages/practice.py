@@ -26,4 +26,9 @@ print("Current time:", dt.now().strftime("%Y-%m-%d %H:%M:%S"))
 
 # import { datetime as dt } from "./datetime.js";
 
+# 3. Exploring what is inside a module using dir()
+import random
+print("Random number (1-10):",random.randint(1,10))
+print("Choice from list:",random.choice(["FastAPI", "LangChain", "RAG"]))
+
 
