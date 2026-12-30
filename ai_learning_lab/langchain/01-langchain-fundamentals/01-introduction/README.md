@@ -72,18 +72,23 @@ initChatModel() is a helper function in LangChain that allows you to initialize 
 
 Normally, you initialize Gemini like this:
 ==============================================
+```javascript
 import { ChatGoogle } from "@langchain/google";
 
 const model = new ChatGoogle({
     model: "gemini-3.5-flash-lite"
 });
+```
 =============================================
 
 With initChatModel, you can initialize the model using a common function.
 
 The main benefit is that switching between AI providers becomes easier.
 ---------------------------------------------
-import "dotenv/config";
+<details>
+<summary>📌 Click to see the code</summary>
+
+```javascript
 import { initChatModel } from "langchain";
 
 const model = await initChatModel("gemini-3.5-flash-lite", {
@@ -91,7 +96,10 @@ const model = await initChatModel("gemini-3.5-flash-lite", {
     temperature: 0
 });
 
-const response = await model.invoke("Explain Node.js in simple words.");
+const response = await model.invoke("Explain Node.js");
 
 console.log(response.content);
+```
+
+</details>
 ---------------------------------------------
