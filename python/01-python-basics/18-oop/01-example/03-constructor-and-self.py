@@ -35,8 +35,8 @@ Yahan:
 class Employee:
 
     def __init__(self,name,salary):
-        self.name = name
-        self.salary = salary
+        self.name = name # Instance attribute
+        self.salary = salary # Instance attribute
 
 
 # Create objects

@@ -1,7 +1,7 @@
 # 1. Create a class
 class Student:
-    name="sonu"
-    age=25
+    name="sonu"  # Class attribute
+    age=25   # Class attribute
 
     def study(self):
         print("studnet is studying.")
